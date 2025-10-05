@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    <bean id="c1" class="dao.CalculV1" primary="true"></bean>
+    <bean id="c2" class="dao.CalculV2"></bean>
+    <bean id="gestion" class="metier.Gestion" init-method="message">
+        <property name="cal" ref="c2"></property>
+    </bean>
+</beans>
